@@ -1,23 +1,6 @@
 # 🧬 RNA-seq Differential Gene Expression Analysis
 ## Obesity vs. Normal Weight in The Simpsons
 ## Repository Structure
-Del FASTQ a la saciedad
-├── required packages
-├── experimental design
-├── paired-end read synchronization
-├── salmon quantificaciton
-├── count matrix
-├── differential gene expressión
-│   ├── DESeq2/
-│   ├── edgeR/
-│   └── DESeq2 vs edgeR/
-├── data visulization/                   
-│   ├── volcano plot/
-│   ├── log2Fold change/
-│   ├── PCA/
-│   ├── heatmap/
-│   ├── reactome/
-│   ├── gene ontology/
 
 ### 📌 Project Overview
 
