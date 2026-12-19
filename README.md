@@ -1,7 +1,24 @@
 # 🧬 RNA-seq Differential Gene Expression Analysis
 ## Obesity vs. Normal Weight in The Simpsons
 ## Repository Structure
-
+```text
+RNA-seq-Differential-Expression/
+├── Quality-Control/
+├── Paired-End-Read-Synchronization/
+├── Salmon-Quantification/
+├── 06-Count-Matrix-tximport/
+├── 07-Differential-Expression/
+│   ├── DESeq2-analysis
+│   ├── edgeR-analysis
+│   └── DESeq2 vs. edgeR
+├── Data Visualization/
+│   ├── Volcano plot
+│   ├── Functional Enrichment Analysis (Reactome)
+│   ├── Principal Componet Analysis (PCA)
+│   ├── Log2 Fold Change of 37 Genes
+│   ├── Heatmap of Differentially Expressed Genes
+│   └── Gene Ontology (GO)
+```
 ### 📌 Project Overview
 
 This project presents a differential gene expression analysis
